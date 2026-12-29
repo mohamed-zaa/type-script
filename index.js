@@ -1,22 +1,16 @@
 "use strict";
-// QUESTION 1: Variables
-let productName = "Laptop";
-let price = 1200;
-let discountAvailable = true;
-productName = "Phone";
-price = 900;
-discountAvailable = false;
-console.log(productName);
-console.log(price);
-console.log(discountAvailable);
-// QUESTION 2: Function
-function getDiscount(price, discount) {
-    return price - price * discount;
-}
-console.log(getDiscount(100, 0.2));
-// QUESTION 3: Dangerous any oo laga fogaado
-function printLength(x) {
-    console.log(typeof x === "string" ? x.length : "Invalid input");
-}
-printLength("Hello");
-printLength(123);
+// tan koowaad
+let names = ["Ali", "Ahmed"];
+let grades = [90, 80];
+let statuses = [true, false];
+// Correct
+names.push("Mohamed");
+grades.push(95);
+statuses.push(true);
+// Wrong - TypeScript errors
+// names.push(100);
+// grades.push("A");
+// status.push("Active");
+console.log(names);
+console.log(grades);
+console.log(statuses);

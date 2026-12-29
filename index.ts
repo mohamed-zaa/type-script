@@ -1,45 +1,49 @@
 
-// 1:
+// tan koowaad
+let names: string[] = ["Ali", "Ahmed"];
+let grades: number[] = [90, 80];
+let statuses: boolean[] = [true, false];
 
-let productName: string = "Laptop";
-let price: number = 1200;
-let discountAvailable: boolean = true;
+// Correct
+names.push("Mohamed");
+grades.push(95);
+statuses.push(true);
 
-productName = "Phone";
-price = 900;
-discountAvailable = false;
+// Wrong 
+names.push(100);
+grades.push("A");
+statuses.push("Active");
 
-console.log(productName);
-console.log(price);
-console.log(discountAvailable);
-
-
-// 2:
-
-function getDiscount(price: number, discount: number): number {
-    return price - price * discount;
-}
-
-console.log(getDiscount(100, 0.2));
-
-// 3:
-
-function printLength(x: string | number): void {
-    console.log(typeof x === "string" ? x.length : "Invalid input");
-}
-
-printLength("Hello");
-printLength(123);
+console.log(names);
+console.log(grades);
+console.log(statuses);
 
 
-// jawabaha
+// tan labaad
+
+let products: string[] = ["Phone", "Laptop"];
+
+// Correct
+products.push("Tablet");
+
+// Wrong 
+products.push(99);
 
 
 
-Phone
-900
-false
-80
-5
-Invalid input
- 
+// tan sadexaad
+
+let location: [string, number, number] = [
+    "Garowe",
+    8.4,
+    48.5
+];
+
+
+// wrong
+
+let location: [string, number, number] = [
+    8.4,
+    "Garowe",
+    48.5
+];
