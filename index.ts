@@ -1,4 +1,7 @@
 
+
+
+// exercise 2
 // tan koowaad
 let names: string[] = ["Ali", "Ahmed"];
 let grades: number[] = [90, 80];
